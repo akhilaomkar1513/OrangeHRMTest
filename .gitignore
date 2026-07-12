@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+# PyCharm
+.idea/
+
+# Pytest
+.pytest_cache/
+
+# Reports
+allure-report/
+allure-results/
+reports/
+
+# OS
+.DS_Store
+Thumbs.db
